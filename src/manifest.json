@@ -1,0 +1,14 @@
+{
+	"manifest_version": 1,
+	"id": "com.gunsnprices.joplin",
+	"app_min_version": "3.1",
+	"version": "0.1.0",
+	"name": "GunsNPrices",
+	"description": "Normalize caliber names, insert cost per round for ammo and add range log tables to your notes. Works offline.",
+	"author": "GunsNPrices",
+	"homepage_url": "https://gunsnprices.com",
+	"repository_url": "https://github.com/gunsnprices/joplin-plugin-gunsnprices",
+	"keywords": ["firearms", "guns", "ammo", "caliber", "cost per round", "range log", "shooting"],
+	"categories": ["editor", "productivity"],
+	"screenshots": []
+}
