@@ -8,7 +8,7 @@
     "updateVersion": "webpack --env joplin-plugin-config=updateVersion",
     "update": "npm install -g generator-joplin && yo joplin --node-package-manager npm --update --force",
     "lint": "tsc --noEmit -p .",
-    "test": "tsc -p test && node --test \"test-build/test/*.test.js\""
+    "test": "tsc -p test && node --test test-build/test/*.test.js"
   },
   "license": "MIT",
   "author": "GunsNPrices <app@gunsnprices.com> (https://gunsnprices.com)",
